@@ -4,7 +4,7 @@
      ============================================================ -->
 
 <p align="center">
-  <img src="./assets/header-hud.svg" alt="matrix header" width="100%"/>
+  <img src="./assets/header-network.svg" alt="matrix header" width="100%"/>
 </p>
 
 <p align="center">
@@ -87,9 +87,8 @@
 <br/>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/LINKEDIN_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00ff41" alt="linkedin"/></a>
-  <a href="https://t.me/TELEGRAM_HANDLE"><img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=00ff41" alt="telegram"/></a>
-  <a href="mailto:EMAIL@EXAMPLE.COM"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00ff41" alt="email"/></a>
+  <a href="https://www.linkedin.com/in/ravshan-mamasoliev-88265022b/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00ff41" alt="linkedin"/></a>
+  <a href="mailto:savuroff@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00ff41" alt="email"/></a>
 </p>
 
 </details>
