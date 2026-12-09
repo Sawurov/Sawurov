@@ -39,7 +39,7 @@
 ```
 
 <details>
-<summary><b><code> [ OPEN ] current_missions.log</code></b></summary>
+<summary><b><code>[ OPEN ] current_missions.log</code></b></summary>
 <br/>
 
 ```diff
@@ -51,7 +51,7 @@
 </details>
 
 <details>
-<summary><b><code> [ DECRYPT ] tech_stack.sys</code></b></summary>
+<summary><b><code>[ DECRYPT ] tech_stack.sys</code></b></summary>
 <br/>
 
 <p align="center">
@@ -68,7 +68,7 @@
 </details>
 
 <details>
-<summary><b><code>▸ [ SCAN ] system_metrics.dat</code></b></summary>
+<summary><b><code>[ SCAN ] system_metrics.dat</code></b></summary>
 <br/>
 
 <p align="center">
