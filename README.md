@@ -76,7 +76,7 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sawurov&background=000000&border=000000&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=7DFF9E&currStreakLabel=00FF41&sideLabels=7DFF9E&dates=2E8B57&stroke=003B00&hide_border=true" alt="streak"/>
+  <img src="https://streak-stats.demolab.com?user=sawurov&background=030604&border=030604&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=7DFF9E&currStreakLabel=00FF41&sideLabels=7DFF9E&dates=2E8B57&stroke=003B00&hide_border=true" alt="streak"/>
 </p>
 
 </details>
