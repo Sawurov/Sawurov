@@ -72,7 +72,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sawurov/sawurov/output/metrics.svg" alt="metrics" width="100%"/>
+  <img src="https://raw.githubusercontent.com/sawurov/sawurov/output/metrics.svg?v=2" alt="metrics" width="100%"/>
 </p>
 
 <p align="center">
