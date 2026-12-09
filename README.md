@@ -39,7 +39,7 @@
 ```
 
 <details>
-<summary><b><code>▸ [ OPEN ] current_missions.log</code></b></summary>
+<summary><b><code> [ OPEN ] current_missions.log</code></b></summary>
 <br/>
 
 ```diff
@@ -51,7 +51,7 @@
 </details>
 
 <details>
-<summary><b><code>▸ [ DECRYPT ] tech_stack.sys</code></b></summary>
+<summary><b><code> [ DECRYPT ] tech_stack.sys</code></b></summary>
 <br/>
 
 <p align="center">
@@ -72,8 +72,7 @@
 <br/>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sawurov&show_icons=true&hide_border=true&bg_color=000000&title_color=00ff41&text_color=7dff9e&icon_color=00ff41&ring_color=00ff41&rank_icon=github" alt="stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sawurov&layout=compact&hide_border=true&bg_color=000000&title_color=00ff41&text_color=7dff9e" alt="langs"/>
+  <img src="https://raw.githubusercontent.com/sawurov/sawurov/output/metrics.svg" alt="metrics" width="100%"/>
 </p>
 
 <p align="center">
@@ -83,7 +82,7 @@
 </details>
 
 <details>
-<summary><b><code>▸ [ CONNECT ] open_channel.sh</code></b></summary>
+<summary><b><code> [ CONNECT ] open_channel.sh</code></b></summary>
 <br/>
 
 <p align="center">
