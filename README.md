@@ -44,7 +44,7 @@
 
 ```diff
 + [ACTIVE]  v00w          — AI ops-agent platform for B2B companies
-+ [ACTIVE]  Rittmo        — SaaS for clinics & beauty: bookings, P&L, unit economics
++ [ACTIVE]  BILLZ        — SaaS for retail & grocery: Superpower for stores, P&L, unit economics
 + [R&D]     voice-bots    — Telegram voice assistants on top of business systems
 ```
 

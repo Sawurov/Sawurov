@@ -1,9 +1,9 @@
-name: matrix-snake
+name: matrix-profile
 
 on:
   schedule:
-    - cron: "0 */12 * * *"   # обновление каждые 12 часов
-  workflow_dispatch:          # ручной запуск из вкладки Actions
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
   push:
     branches: [main]
 
@@ -11,18 +11,25 @@ permissions:
   contents: write
 
 jobs:
-  generate:
+  build:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: generate snake svg
+      - uses: actions/checkout@v4
+
+      - name: metrics card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/metrics.py "${{ github.repository_owner }}" dist/metrics.svg
+
+      - name: contribution snake
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake-matrix.svg?color_snake=#00ff41&color_dots=#0a0f0a,#003b00,#008f11,#00c62b,#00ff41
 
-      - name: push to output branch
+      - name: publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
