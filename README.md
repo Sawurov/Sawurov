@@ -82,7 +82,7 @@
 </details>
 
 <details>
-<summary><b><code> [ CONNECT ] open_channel.sh</code></b></summary>
+<summary><b><code>[ CONNECT ] open_channel.sh</code></b></summary>
 <br/>
 
 <p align="center">
